@@ -1,5 +1,11 @@
 # Nearby
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-nearby — Find the people you came with, inside a venue." width="100%">
+</p>
+<!-- visual:end -->
+
 Find the people you came with, inside a venue — a mela, a mall, a stadium. **Coarse proximity from
 anchor check-ins: no GPS, no coordinates, no location history.**
 
