@@ -77,6 +77,12 @@ node tests/ui-tests.js        # the page in jsdom — 25 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+90 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026. Five failed: every distance reading "nearest" (1 failure), a
 check-in keeping a history (1), the pin never reaching the second device (crash), a broken room replaced
 with an empty one (3), a check-in at a nonexistent anchor accepted (crash). **One survived — the
